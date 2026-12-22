@@ -1,9 +1,20 @@
 # Hackathon Team Sign-up
 
-Write one sentence here that describes your product.
+**About:**
+A system to register hackathon teams and handle member dropouts gracefully.
 
-How to use it:
+**How to use it:**
+1. Enter team member count and designer status.
+2. Submit the registration 48 hours before the event.
+3. Check the team status if a member drops out.
 
-How to add a change:
+**How to add a change:**
+1. Create your own branch from main.
+2. Commit your changes and open a pull request.
+3. Ask a teammate to review and merge your pull request.
 
-Team:
+**Team:**
+* Rasil: Product Owner
+* Lamis: Software Developer
+* Rima: QA Tester
+* Rital: QA Engineer
