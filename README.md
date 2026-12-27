@@ -14,7 +14,7 @@ A system to register hackathon teams and handle member dropouts gracefully.
 3. Ask a teammate to review and merge your pull request.
 
 **Team:**
-* Rasil: Product Owner
+* Raseel: Product Owner
 * Lamis: Software Developer
-* Rima: QA Tester
+* Reema: QA Tester
 * Rital: QA Engineer
